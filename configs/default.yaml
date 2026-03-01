@@ -1,0 +1,55 @@
+# ImmunoPore default pipeline parameters
+
+threads: 8
+
+# QC and filtering
+qc:
+  min_read_length: 1000
+  max_read_length: 200000
+  min_quality: 10
+  min_quality_sup: 20
+
+# Error correction
+error_correction:
+  mode: auto  # auto, herro, canu, skip
+  herro_model: null
+  canu_genome_size: 10m
+
+# Alignment
+alignment:
+  minimap2_preset: map-ont
+  flank_size: 50000
+  secondary: false
+
+# Assembly
+assembly:
+  assembler: flye  # flye, hifiasm
+  flye_read_type: nano-hq  # nano-raw, nano-hq, nano-corr
+  min_overlap: 3000
+  medaka_model: r1041_e82_400bps_sup_v5.0.0
+  polish_rounds: 1
+
+# Annotation
+annotation:
+  igblast_num_alignments_v: 5
+  igblast_num_alignments_d: 3
+  igblast_num_alignments_j: 3
+  rss_min_score: 0.5
+
+# Novel allele detection
+novel_alleles:
+  min_confidence: 0.7
+  min_read_support: 10
+  min_identity_known: 1.0
+  min_identity_novel_allele: 0.95
+  min_identity_novel_gene: 0.80
+
+# Coverage thresholds for mosdepth
+coverage:
+  thresholds: [1, 5, 10, 20, 50]
+
+# Reporting
+reporting:
+  html: true
+  json_output: true
+  airr_tsv: true

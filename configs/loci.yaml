@@ -1,0 +1,189 @@
+# ImmunoPore target locus coordinates (GRCh38)
+
+loci:
+  IGH:
+    chrom: chr14
+    start: 105586437
+    end: 106879844
+    description: "Immunoglobulin heavy chain locus"
+    subloci:
+      IGHV:
+        start: 105586437
+        end: 106368585
+      IGHD:
+        start: 106368586
+        end: 106410428
+      IGHJ:
+        start: 106410429
+        end: 106505099
+      IGHC:
+        start: 106505100
+        end: 106879844
+
+  IGK:
+    chrom: chr2
+    start: 88857361
+    end: 90235368
+    description: "Immunoglobulin kappa chain locus"
+    subloci:
+      IGKV_proximal:
+        start: 89156874
+        end: 89630436
+      IGKV_distal:
+        start: 88857361
+        end: 89156873
+      IGKJ:
+        start: 89630437
+        end: 89838063
+      IGKC:
+        start: 89838064
+        end: 90235368
+
+  IGL:
+    chrom: chr22
+    start: 22026076
+    end: 22922913
+    description: "Immunoglobulin lambda chain locus"
+    subloci:
+      IGLV:
+        start: 22026076
+        end: 22550000
+      IGLJ:
+        start: 22550001
+        end: 22680000
+      IGLC:
+        start: 22680001
+        end: 22922913
+
+  TRA:
+    chrom: chr14
+    start: 21621904
+    end: 22552132
+    description: "T-cell receptor alpha locus"
+    subloci:
+      TRAV:
+        start: 21621904
+        end: 22090000
+      TRAJ:
+        start: 22090001
+        end: 22400000
+      TRAC:
+        start: 22400001
+        end: 22552132
+
+  TRD:
+    chrom: chr14
+    start: 22422546
+    end: 22466577
+    description: "T-cell receptor delta locus (nested within TRA)"
+    subloci:
+      TRDV:
+        start: 22422546
+        end: 22440000
+      TRDD:
+        start: 22440001
+        end: 22450000
+      TRDJ:
+        start: 22450001
+        end: 22460000
+      TRDC:
+        start: 22460001
+        end: 22466577
+
+  TRB:
+    chrom: chr7
+    start: 142299011
+    end: 142813287
+    description: "T-cell receptor beta locus"
+    subloci:
+      TRBV:
+        start: 142299011
+        end: 142600000
+      TRBD:
+        start: 142600001
+        end: 142650000
+      TRBJ:
+        start: 142650001
+        end: 142750000
+      TRBC:
+        start: 142750001
+        end: 142813287
+
+  TRG:
+    chrom: chr7
+    start: 38240024
+    end: 38368055
+    description: "T-cell receptor gamma locus"
+    subloci:
+      TRGV:
+        start: 38240024
+        end: 38310000
+      TRGJ:
+        start: 38310001
+        end: 38350000
+      TRGC:
+        start: 38350001
+        end: 38368055
+
+  HLA:
+    chrom: chr6
+    start: 28510120
+    end: 33480577
+    description: "Major histocompatibility complex"
+    subloci:
+      HLA_class_I:
+        start: 28510120
+        end: 30000000
+      HLA_class_III:
+        start: 30000001
+        end: 32000000
+      HLA_class_II:
+        start: 32000001
+        end: 33480577
+
+  KIR:
+    chrom: chr19
+    start: 54724442
+    end: 55115753
+    description: "Killer immunoglobulin-like receptor locus"
+
+  FCGR:
+    chrom: chr1
+    start: 161505430
+    end: 161678654
+    description: "Fc gamma receptor gene cluster"
+    subloci:
+      FCGR2A:
+        start: 161505430
+        end: 161525000
+      FCGR2B:
+        start: 161630944
+        end: 161648000
+      FCGR2C:
+        start: 161560000
+        end: 161580000
+      FCGR3A:
+        start: 161511549
+        end: 161520000
+      FCGR3B:
+        start: 161587901
+        end: 161610000
+
+  FCAR:
+    chrom: chr19
+    start: 54891784
+    end: 54907807
+    description: "Fc alpha receptor (CD89)"
+
+  FCER:
+    chrom: chr1
+    start: 159272655
+    end: 159308519
+    description: "Fc epsilon receptor gene cluster"
+    subloci:
+      FCER1A:
+        start: 159272655
+        end: 159285000
+      FCER1G:
+        start: 159290000
+        end: 159308519
